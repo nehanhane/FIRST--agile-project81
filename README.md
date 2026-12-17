@@ -2,7 +2,7 @@
 # project Description
 This project is developed as part of an Agile practical assignment to understand team collection and version control.
 
-##Team Members
+## Team Members
 - Nhane Neha
 - Narvate Shaswati
 
@@ -12,7 +12,7 @@ This project is developed as part of an Agile practical assignment to understand
 - Agile Board
 - Markdown
 
-##Branching Strategy
+## Branching Strategy
 - main:stable code
 - feature branches:individual features
 
