@@ -1,5 +1,5 @@
-#Restaurant Management System
-##project Description
+# Restaurant Management System
+# project Description
 This project is developed as part of an Agile practical assignment to understand team collection and version control.
 
 ##Team Members
